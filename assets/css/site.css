@@ -68,6 +68,10 @@ p.en { margin-top: -0.4em; }
   background: rgba(7, 13, 31, 0.9);
   border-bottom: 1px solid var(--line);
 }
+/* ページ内リンク（#v3-0 など）で飛んだ先の見出しが、上の固定ヘッダーに隠れないようにする。ヘッダーの高さ（57px・狭い画面で折り返すと75px／105px）＋余白 */
+html { scroll-padding-top: 76px; }
+@media (max-width: 600px) { html { scroll-padding-top: 96px; } }
+@media (max-width: 420px) { html { scroll-padding-top: 124px; } }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; flex-wrap: wrap; }
 .brand { font-family: var(--font-num); font-weight: 800; font-size: 1.25rem; letter-spacing: 0.08em; color: var(--text); text-decoration: none; }
 .brand span { color: var(--gold); }
